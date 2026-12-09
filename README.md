@@ -199,8 +199,16 @@ The `dummy_most_frequent` classifier achieves **89.04% accuracy** by predicting 
 
 ---
 
-## 11. References & AI Assistance Disclosure
+## 11. External References, Integrity & AI Assistance Disclosure
 
-- **Dataset:** Moro, S., Cortez, P., & Rita, P. (2014). *A Data-Driven Approach to Predict the Success of Bank Telemarketing*. Decision Support Systems, UCI Machine Learning Repository (`bank-additional.csv`).
-- **Libraries:** `scikit-learn`, `pandas`, `numpy`, `matplotlib`, `seaborn`, `joblib`, `FastAPI`, `uvicorn`, `pytest`.
-- **AI Assistance Disclosure:** An AI coding assistant (Google Antigravity / Gemini) was used to help scaffold the modular Python scripts (`schema.py`, `eda.py`, `train.py`, `predict.py`, `app.py`), generate visualizations, write verification tests, and draft documentation. All preprocessing choices, leakage controls, metric evaluations, and error analyses have been verified directly against the generated outputs.
+- **Dataset & Research Reference:**
+  - Moro, S., Cortez, P., & Rita, P. (2014). *A Data-Driven Approach to Predict the Success of Bank Telemarketing*. Decision Support Systems, 62, 22–31.
+  - UCI Machine Learning Repository — Bank Marketing Dataset (`bank-additional.csv`): https://archive.ics.uci.edu/dataset/222/bank+marketing
+- **Open-Source Libraries & Documentation:**
+  - `scikit-learn` (`ColumnTransformer`, `Pipeline`, `SimpleImputer`, `StandardScaler`, `OneHotEncoder`, `StratifiedKFold`, `DummyClassifier`, `LogisticRegression`, `RandomForestClassifier`)
+  - `pandas`, `numpy`, `matplotlib`, `seaborn`, `joblib`, `FastAPI`, `uvicorn`, `pydantic`, `httpx`, `pytest`
+- **Substantive AI Assistance Disclosure:**
+  - **Model Used:** **Gemini 4 Hydrogen** (via Google Antigravity)
+  - **Scope of Assistance:** Substantive AI assistance was used to scaffold and implement the modular codebase (`schema.py`, `eda.py`, `train.py`, `predict.py`, `app.py`), configure the `ColumnTransformer` + `Pipeline` leakage-safe workflow, generate EDA and evaluation visualizations, write automated tests (`tests/test_pipeline.py`), and structure this `README.md`.
+- **Candidate Verification & Explainability:**
+  - Every metric, plot, preprocessing decision (e.g., excluding post-call `duration`, encoding `pdays=999` with an indicator, handling unseen categories with `handle_unknown="ignore"`), class-imbalance comparison, threshold trade-off, and sample misclassification has been executed, inspected, and verified against the actual outputs of `eda.py`, `train.py`, `predict.py`, and `pytest`, and can be explained end-to-end.
