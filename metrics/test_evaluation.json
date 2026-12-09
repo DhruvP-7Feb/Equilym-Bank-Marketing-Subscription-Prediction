@@ -1,0 +1,82 @@
+{
+  "selected_model": "rf_balanced",
+  "threshold": 0.5,
+  "n_train": 3295,
+  "n_test": 824,
+  "test_positive_count": 90,
+  "accuracy": 0.8799,
+  "precision_yes": 0.4587,
+  "recall_yes": 0.5556,
+  "f1_yes": 0.5025,
+  "average_precision": 0.4409,
+  "roc_auc": 0.7846,
+  "confusion_matrix": {
+    "tn": 675,
+    "fp": 59,
+    "fn": 40,
+    "tp": 50
+  },
+  "outreach_pct_at_default_threshold": 13.23,
+  "top_15_features": [
+    {
+      "feature": "num__euribor3m",
+      "importance": 0.1592
+    },
+    {
+      "feature": "num__nr.employed",
+      "importance": 0.1537
+    },
+    {
+      "feature": "num__emp.var.rate",
+      "importance": 0.0997
+    },
+    {
+      "feature": "num__cons.conf.idx",
+      "importance": 0.0556
+    },
+    {
+      "feature": "num__age",
+      "importance": 0.0508
+    },
+    {
+      "feature": "num__cons.price.idx",
+      "importance": 0.0437
+    },
+    {
+      "feature": "pdays__missingindicator_pdays",
+      "importance": 0.039
+    },
+    {
+      "feature": "pdays__pdays",
+      "importance": 0.0363
+    },
+    {
+      "feature": "num__campaign",
+      "importance": 0.0293
+    },
+    {
+      "feature": "cat__poutcome_success",
+      "importance": 0.0267
+    },
+    {
+      "feature": "num__previous",
+      "importance": 0.0245
+    },
+    {
+      "feature": "cat__contact_telephone",
+      "importance": 0.0212
+    },
+    {
+      "feature": "cat__poutcome_nonexistent",
+      "importance": 0.0165
+    },
+    {
+      "feature": "cat__contact_cellular",
+      "importance": 0.0155
+    },
+    {
+      "feature": "cat__month_may",
+      "importance": 0.0136
+    }
+  ]
+}

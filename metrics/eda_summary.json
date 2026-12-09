@@ -1,0 +1,136 @@
+{
+  "n_rows": 4119,
+  "n_columns": 21,
+  "n_input_features_raw": 20,
+  "n_allowed_precall_features": 19,
+  "excluded_leakage_features": [
+    "duration"
+  ],
+  "explicit_null_count": 0,
+  "duplicate_row_count": 0,
+  "target_distribution": {
+    "no": 3668,
+    "yes": 451,
+    "yes_rate_pct": 10.95,
+    "imbalance_ratio_no_to_yes": 8.13
+  },
+  "unknown_categorical_values": {
+    "job": {
+      "count": 39,
+      "pct": 0.95
+    },
+    "marital": {
+      "count": 11,
+      "pct": 0.27
+    },
+    "education": {
+      "count": 167,
+      "pct": 4.05
+    },
+    "default": {
+      "count": 803,
+      "pct": 19.5
+    },
+    "housing": {
+      "count": 105,
+      "pct": 2.55
+    },
+    "loan": {
+      "count": 105,
+      "pct": 2.55
+    }
+  },
+  "housing_and_loan_unknown_overlap": 105,
+  "unusual_numeric_values": {
+    "pdays_999_count": 3959,
+    "pdays_999_pct": 96.12,
+    "pdays_real_min": 0,
+    "pdays_real_max": 21,
+    "duration_zero_count": 1,
+    "duration_max_seconds": 3643,
+    "campaign_gt_10_count": 87,
+    "campaign_max": 35
+  },
+  "numeric_summary": {
+    "age": {
+      "dtype": "int64",
+      "min": 18.0,
+      "median": 38.0,
+      "mean": 40.114,
+      "max": 88.0,
+      "std": 10.313
+    },
+    "campaign": {
+      "dtype": "int64",
+      "min": 1.0,
+      "median": 2.0,
+      "mean": 2.537,
+      "max": 35.0,
+      "std": 2.568
+    },
+    "pdays": {
+      "dtype": "int64",
+      "min": 0.0,
+      "median": 999.0,
+      "mean": 960.422,
+      "max": 999.0,
+      "std": 191.923
+    },
+    "previous": {
+      "dtype": "int64",
+      "min": 0.0,
+      "median": 0.0,
+      "mean": 0.19,
+      "max": 6.0,
+      "std": 0.542
+    },
+    "emp.var.rate": {
+      "dtype": "float64",
+      "min": -3.4,
+      "median": 1.1,
+      "mean": 0.085,
+      "max": 1.4,
+      "std": 1.563
+    },
+    "cons.price.idx": {
+      "dtype": "float64",
+      "min": 92.201,
+      "median": 93.749,
+      "mean": 93.58,
+      "max": 94.767,
+      "std": 0.579
+    },
+    "cons.conf.idx": {
+      "dtype": "float64",
+      "min": -50.8,
+      "median": -41.8,
+      "mean": -40.499,
+      "max": -26.9,
+      "std": 4.595
+    },
+    "euribor3m": {
+      "dtype": "float64",
+      "min": 0.635,
+      "median": 4.857,
+      "mean": 3.621,
+      "max": 5.045,
+      "std": 1.734
+    },
+    "nr.employed": {
+      "dtype": "float64",
+      "min": 4963.6,
+      "median": 5191.0,
+      "mean": 5166.482,
+      "max": 5228.1,
+      "std": 73.668
+    },
+    "duration": {
+      "dtype": "int64",
+      "min": 0.0,
+      "median": 181.0,
+      "mean": 256.788,
+      "max": 3643.0,
+      "std": 254.704
+    }
+  }
+}
